@@ -2,7 +2,6 @@
 
 http://www.geeksforgeeks.org/g-fact-46/
 
-
 How are Java objects stored in memory?
 
 1.3 
@@ -31,12 +30,6 @@ public class Main {
     }
 }
  
-Run on IDE
-Allocating memory using new() makes above program work.
-
-
-
-
 class Test {
     // class contents
     void show() {
