@@ -8,7 +8,7 @@ Flags : A collection of flags that describe the state of the object, including t
 Lock : The synchronization information for the object — that is, whether the object is currently synchronized.
 Size : The size of the array.
 Figure 3 shows an example layout for an int array object:
-
+![](https://www.ibm.com/developerworks/library/j-codetoheap/figure3.gif)
 Figure 3. Example layout of an int array object for a 32-bit Java process
 Example layout of an int array object for a 32-bit Java process
 In Figure 3, 160 bits of data store the 32 bits of data in the int value, because the array metadata uses the rest of those 160 bits. For primitives such as byte, int, and long, a single-entry array is more expensive in terms of memory than the corresponding wrapper object (Byte, Integer, or Long) for the single field.
