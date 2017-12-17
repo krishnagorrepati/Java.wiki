@@ -1,5 +1,7 @@
 http://www.geeksforgeeks.org/variable-scope-in-java/
 
+http://tutorials.jenkov.com/java/access-modifiers.html
+
 Scope of Variables In Java
 
 1.6 
