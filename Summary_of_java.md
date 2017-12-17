@@ -1,1 +1,1 @@
-http://tutorials.jenkov.com/java
+http://tutorials.jenkov.com/java/
