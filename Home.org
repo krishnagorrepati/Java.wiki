@@ -1,0 +1,2 @@
+1).In Java, all objects are dynamically allocated on Heap. ... In Java, when we only declare a variable of a class type, only a reference is created (memory is not allocated for the object). To allocate memory to an object, we must use new().
+
